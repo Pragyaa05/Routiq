@@ -1,0 +1,11 @@
+pandas
+numpy
+faker
+pymysql
+python-dotenv
+scikit-learn
+matplotlib
+joblib
+ipykernel
+fastapi
+uvicorn
